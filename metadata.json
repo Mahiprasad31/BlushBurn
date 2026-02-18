@@ -1,0 +1,8 @@
+
+{
+  "name": "StudentFit AI - Personalized Workout & Diet Planner",
+  "description": "A budget-friendly fitness and nutrition planner specifically designed for students, offering AI-generated workout routines and culturally-aware meal plans.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
